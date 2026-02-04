@@ -1,0 +1,17 @@
+button{
+    text-transform:uppercase;
+    padding: 1rem 1.5rem;
+    background-color: #a53030;
+    border: none;
+    color:#090a14;
+    cursor: pointer;
+    opacity: 0.9;
+    flex: 1;
+}
+
+button:hover{
+    opacity: 1;
+}
+#clear-btn{
+    background-color: #819796;
+}
